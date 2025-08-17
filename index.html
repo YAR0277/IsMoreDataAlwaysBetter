@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is More Data Always Better</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+	<h1>Is More Data Always Better?</h1>
+    <p id="msg">In the book Antifragile (p.126), N. Taleb writes: <blockquote><i> The more frequently you look at data, the more noise you are
+	disproportionally likely to get (rather than the valuable part, called the signal); hence the higher the noise-to-signal ratio.
+	</i></blockquote></p>
+	<h3>Comparison of Monthly-Weekly Observations</h3>
+	<p>The plot below compares the amount of noise in <b>monthly</b> observations of the Dow Jones Industrial Average (DJI) to the amount of noise in 
+	<b>weekly</b> observations.</p>
+	<img src="images/DJI-noise-monthly-weekly.png">
+	<h3>Comparison of Monthly-Daily Observations</h3>
+	<p>The next plot below compares the amount of noise in <b>monthly</b> observations of DJI to the amount of noise in 
+	<b>daily</b> observations.</p>
+	<img src="images/DJI-noise-monthly-daily.png">
+	<h3>Summary: Noise by Frequency of Observations</h3>	
+    <p>The following table summarizes the Signal-to-Noise Ratio (SNR) of monthly, weekly and daily observations. It quantifies noise values
+	for these observation frequencies and shows the percent increase of noise for weekly and daily observations compared with monthly observations.</p>	
+	<table>
+    <tr><th></th><th>SNR [dB]</th><th>Noise [Points]</th><th>Noise Increase over Monthly [%]</th></tr>
+	<tr><td><b>Monthly</b></td><td>64.72</td><td>628.86</td><td>-</td></tr>
+	<tr><td><b>Weekly</b></td><td>62.85</td><td>945.38</td><td>50.33</td></tr>
+	<tr><td><b>Daily</b></td><td>62.69</td><td>983.84</td><td>56.45</td></tr>
+	</table>
+	<p>As the frequency of observations increases (and the amount of data) the Noise increases and the SNR decreases.
+	In comparison with monthly observations, one observes 50.33% (56.45%) more noise in the
+	measurements when one observes on a weekly (daily) basis.</p>
+	<h2>Conclusion</h2>
+	<p>A more frequently exposure to data increases one's exposure to Noise at the expense of Signal.</p>
+</body>
+</html>
